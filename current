@@ -1,0 +1,86 @@
+Professional Summary:
+A highly adaptable Engineer with nearly two years of experience in Software Development and
+DevOps Engineering. My work has primarily focused on architecting and automating complex,
+cloud-native systems for a high-impact, greenfield public sector project—the Integrated Data Service
+(IDS). This experience has honed my ability to design and optimise scalable, high-performance
+infrastructure, emphasising automation, security, and reliability. I am eager to apply my technical
+expertise in a fast-paced, data-driven environment where real-time systems and robust engineering
+are critical to success.
+
+Tech Skills:
+Cloud: Google Cloud Platform (GCP) - Firestore, BigQuery, Cloud Run, Pub/sub,
+Logs Explorer, IAM, Cloud Storage
+Programming: Python
+Scripting: Python, Bash
+Infrastructure as Code: Terraform, YAML
+APIs: gRPC and RESTful
+CI/CD Tools: Cloud Build, Github Actions, Slack
+Containerisation/Orchestration: Docker
+Cloud Networking: VPC Networking, VPC Service Controls
+Version Control: Git, Github
+
+Professional Experience:
+Office for National Statistics
+Team - Cloud Architecture and Technical Design (CATD)
+DevSecOps Engineer (Higher Executive Officer - HEO)
+January 2025 – Present
+Junior Software Engineer (Executive Officer - EO)
+September 2023 – December 2024
+
+Engineered large, multi-component systems for the Integrated Data Service (IDS), a
+sophisticated big data platform under construction within the ONS. Provided solutions to
+complex platform engineering challenges, gained exposure to technical best practices in
+DevSecOps engineering.
+Designed and implemented a suite of end-to-end, event-driven cloud run functions to
+automate complex allocation, deployment, and platform engineering tasks. These functions
+act as IDS platform endpoints, orchestrating project CIDR ranges, user accounts using
+Google’s workspace API, and Terraform deployments via the GitHub API. Gained experience
+in software design, cloud architecture and documentation as well as implementation.
+Developed scalable, opinionated and tested terraform modules for various GCP resources.
+One example being Access Context Manager (ACM) postures. These allow developers to
+enforce context-aware access policies. They operate on top of VPC service controls and can
+be used to restrict access to resources based on location, identity, IP address and more.
+Gained the experience necessary to troubleshoot and repair failing builds, employing the full
+value of CI/CD tools such as Cloud Build and Github actions alongside in-house
+monitoring/alerting tools.
+Constantly tuning the release engineering process for crucial repositories through iteration
+and consultation with colleagues and other stakeholders.
+Aided the speed and frequency of software release by carefully reviewing, scrutinising and
+approving the pull requests of my colleagues.
+Collaborated and assisted colleagues, using pair programming when necessary, to guarantee
+the progress of tasks. Exhibited eloquent communication skills through a range of interaction
+scenarios with managers, stakeholders and colleagues.
+Engineered complex CI/CD pipelines integrating GCP components using Bash scripting,
+Python, Terraform, and Slack, while implementing rigorous linting and automated testing to
+ensure code quality and reliability.
+Developed a service account auditing tool in Python, to provide the security team with
+improved visualisation when analysing IAM policy. Communicated effectively across the
+tooling and security teams to ensure timely delivery of this complex product.
+Created testing suites for functionality across IDS, utilising unit, integration and end-to-end
+testing mechanisms to ensure secure and stable deployments.
+
+Alexander Mann Solutions (AMS)
+Trainee Software Engineer
+June 2023 – September 2023
+A paid three month 9am - 5pm lesson-based training scheme.
+Refined a working knowledge of the modern principles of computer science. Utilised
+technologies including Javascript, Python, AWS and Docker.
+Implemented this knowledge within a small team of five to develop and release a full-stack
+website for a cinema.
+Contributed heavily to the backend service and infrastructure of this website. Went on to give
+a presentation to a panel from the ONS and secure an engineering role in my current team.
+
+Education:
+University of Nottingham
+Physics BSc (Hons)
+September 2018 - August 2021
+
+Achieved a 2:2 with a result of 63% in my dissertation.
+Acquired an in-depth understanding of key areas including astrophysics, particle physics,
+quantum physics and computational physics.
+Dissected signal data using Fast Fourier Transforms (FFTs) in my dissertation -
+“A Quantity Theory of Tone ''. Developed a series of scripts to process and visualise oscilloscope data
+and gained a working knowledge of the NumPy, pyVISA and matplotlib packages.
+
+References:
+Available on request
